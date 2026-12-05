@@ -182,6 +182,11 @@ const GetAQuote = () => {
                   </option>
                   <option value="Garage Cleanout">Garage Cleanout</option>
                   <option value="House Cleanout">House Cleanout</option>
+                  <option value="Basement Cleanout">Basement Cleanout</option>
+                  <option value="Apartment Cleanout">Apartment Cleanout</option>
+                  <option value="Multi-Unit Property Cleanout">Multi-Unit Property Cleanout</option>
+                  <option value="Commercial Junk Removal">Commercial Junk Removal</option>
+                  <option value="Hot Tub Removal">Hot Tub Removal</option>
                   <option value="Furniture Removal">
                     Furniture Removal
                   </option>
@@ -225,7 +230,7 @@ const GetAQuote = () => {
                   maxLength={1200}
                   rows={5}
                   className={inputClasses}
-                  placeholder="Anything else we should know (optional)"
+                  placeholder="Tell us about the items, number of units, stairs, access, or scheduling needs (optional)"
                 />
               </div>
 
