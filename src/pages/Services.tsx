@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Home, Sofa, Refrigerator, Hammer, Trees, Trash2 } from "lucide-react";
+import { Home, Sofa, Refrigerator, Hammer, Trees, Trash2, Building2 } from "lucide-react";
 import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
 import servicesImage from "@/assets/junk-removal-services.jpeg";
@@ -9,6 +9,11 @@ const offerings = [
     icon: Home,
     title: "House, Basement, and Garage Cleanouts",
     description: "From one packed room to a whole-property cleanout, we help clear out unwanted junk, boxed clutter, old household items, and general mess left behind.",
+  },
+  {
+    icon: Building2,
+    title: "Apartment & Rental Property Cleanouts",
+    description: "We help landlords, property managers, and apartment communities remove unwanted furniture, appliances, and belongings after move-outs and prepare units for their next occupants. Contact us for single-unit or multi-unit projects.",
   },
   {
     icon: Sofa,
@@ -28,12 +33,12 @@ const offerings = [
   {
     icon: Trees,
     title: "Yard Waste and Outdoor Junk",
-    description: "Branches, bagged yard waste, outdoor clutter, broken equipment, and old backyard junk can all be cleared out to free up your space.",
+    description: "Branches, bagged yard waste, outdoor clutter, broken equipment, and old backyard junk, including hot tubs subject to access and job assessment can all be cleared out to free up your space.",
   },
   {
     icon: Trash2,
     title: "General Junk Removal",
-    description: "If it is taking up space, there is a good chance we can remove it. We handle a wide range of residential junk hauling jobs with straightforward service and clear communication.",
+    description: "If it is taking up space, there is a good chance we can remove it. We handle a wide range of residential and commercial junk hauling jobs with straightforward service and clear communication.",
   },
 ];
 
@@ -48,9 +53,9 @@ const Services = () => {
         <div className="relative section-container text-center max-w-3xl">
           <AnimatedSection>
             <span className="badge-accent mb-4 inline-block">Our Services</span>
-            <h1 className="heading-display mb-6">What We Remove</h1>
+            <h1 className="heading-display mb-6">Junk Removal & Property Cleanout Services</h1>
             <p className="text-body-lg">
-              Junk N Dump handles a wide range of residential junk removal jobs across Oakland County and Macomb County. If it can be loaded safely and hauled away, there is a good chance we can clear it out.
+              Junk N Dump handles residential and commercial junk removal and property cleanouts across Oakland County and Macomb County. If it can be loaded safely and hauled away, there is a good chance we can clear it out.
             </p>
           </AnimatedSection>
         </div>
