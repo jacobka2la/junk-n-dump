@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { MessageSquare, Clock3, FileText, MapPinned, CheckCircle, GraduationCap } from "lucide-react";
+import { MessageSquare, Clock3, FileText, MapPinned, CheckCircle, ShieldCheck } from "lucide-react";
 import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
 import whyChooseUsImage from "@/assets/junk-cleanout-why-choose-us.jpg";
@@ -28,12 +28,12 @@ const strengths = [
   {
     icon: CheckCircle,
     title: "Built For Real Cleanouts",
-    description: "We are set up for furniture, general junk, garage cleanouts, and the everyday removal jobs people need handled quickly.",
+    description: "We handle full house, basement, garage, and apartment cleanouts, including rental turnovers and larger jobs for property managers.",
   },
   {
-    icon: GraduationCap,
-    title: "Student-Owned Hustle",
-    description: "Junk N Dump is local and student-owned, which means customers are supporting a young business that is trying to earn repeat work the right way.",
+    icon: ShieldCheck,
+    title: "Locally Owned & Insured",
+    description: "Junk N Dump LLC carries general liability insurance and is locally owned and operated. We take pride in reliable service and treating your property with care.",
   },
 ];
 
