@@ -14,9 +14,9 @@ const coreValues = [
 ];
 
 const credibilityItems = [
-  { icon: House, title: "Homes & Garages" },
+  { icon: House, title: "Homes & Apartments" },
   { icon: Wrench, title: "Debris Hauling" },
-  { icon: ShieldCheck, title: "Student-Owned" },
+  { icon: ShieldCheck, title: "Insured Crew" },
   { icon: Recycle, title: "Responsible Disposal" },
 ];
 
@@ -31,12 +31,12 @@ const Home = () => {
         </div>
         <div className="relative section-container text-center py-28 md:py-40 lg:py-48">
           <motion.div initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}>
-            <span className="badge-accent mb-6 inline-block">Local • Student-Owned • Same-Day</span>
+            <span className="badge-accent mb-6 inline-block">Locally Owned • Insured • Free Estimates</span>
             <h1 className="font-heading max-w-5xl mx-auto mb-6 text-4xl md:text-5xl lg:text-[3.5rem] font-bold leading-none tracking-tight text-foreground">
-              Junk Removal That Is Fast, Straightforward, and Built for Real Cleanouts
+              Professional Junk Removal & Property Cleanouts
             </h1>
             <p className="text-body-lg max-w-3xl mx-auto mb-10">
-              Junk N Dump helps homeowners, renters, landlords, and small contractors clear out unwanted junk across Oakland and Macomb County. We offer free estimates, same-day availability when possible, and a simple process from first message to final pickup.
+              Junk N Dump helps homeowners, renters, landlords, apartment communities, property managers, and contractors clear out unwanted junk across Oakland and Macomb County. We offer free estimates, same-day availability when possible, and a simple process from first message to final pickup.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
               <Link to="/services" className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-lg bg-primary text-primary-foreground hover:bg-primary-dark transition-colors duration-200 shadow-lg">
@@ -70,7 +70,7 @@ const Home = () => {
 
           <AnimatedSection delay={0.1}>
             <p className="text-body mb-6">
-              Junk N Dump is a local, student-owned junk removal business built around one simple goal: make it easy for people to get rid of unwanted junk without dealing with a long, annoying process. Whether it is an old couch, garage junk, yard debris, or a full cleanout, we keep things simple and move fast.
+              Junk N Dump LLC is a locally owned and insured junk removal company. From single-item pickups to full house and apartment cleanouts, we handle the heavy lifting, hauling, and disposal so you can focus on what comes next.
             </p>
           </AnimatedSection>
 
@@ -82,7 +82,7 @@ const Home = () => {
 
           <AnimatedSection delay={0.2}>
             <p className="text-body">
-              Our focus is straightforward service, fair communication, and showing up ready to work. If you want a free estimate and same-day availability when possible, Junk N Dump is built for exactly that.
+              We carry general liability insurance and work with residential customers, landlords, and property managers on everything from individual pickups to larger property cleanouts. If you want a free estimate and same-day availability when possible, Junk N Dump is built for exactly that.
             </p>
           </AnimatedSection>
         </div>
