@@ -11,6 +11,7 @@ import HowItWorks from "./pages/HowItWorks";
 import WhyChooseUs from "./pages/WhyChooseUs";
 import GetAQuote from "./pages/GetAQuote";
 import NotFound from "./pages/NotFound";
+import ServiceGuide, { guides } from "./pages/ServiceGuide";
 
 const queryClient = new QueryClient();
 
@@ -25,7 +26,8 @@ const pageSEO: Record<string, [string, string]> = {
 function PageSEO() {
   const { pathname } = useLocation();
   useEffect(() => {
-    const entry = pageSEO[pathname];
+    const guide = guides.find(g => "/" + g.slug === pathname);
+    const entry = pageSEO[pathname] ?? (guide ? [guide.title + " in Metro Detroit | Junk N Dump", guide.description + " Serving Oakland and Macomb counties, Michigan."] : undefined);
     if (!entry) return;
     document.title = entry[0];
     document.querySelector('meta[name="description"]')?.setAttribute("content", entry[1]);
@@ -57,6 +59,7 @@ const App = () => (
           <Route path="/how-it-works" element={<HowItWorks />} />
           <Route path="/why-choose-us" element={<WhyChooseUs />} />
           <Route path="/get-a-quote" element={<GetAQuote />} />
+          <Route path="/:slug" element={<ServiceGuide />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
