@@ -38,7 +38,7 @@ const offerings = [
   {
     icon: Trees,
     title: "Yard Waste and Outdoor Junk",
-    description: "Branches, bagged yard waste, outdoor clutter, broken equipment, and old backyard junk, including hot tubs subject to access and job assessment can all be cleared out to free up your space.",
+    description: "Branches, bagged yard waste, outdoor clutter, broken equipment, and old backyard junk can all be cleared out to free up your space. Hot tub removal is also available, subject to access and job assessment.",
   },
   {
     icon: Trash2,
@@ -60,7 +60,7 @@ const Services = () => {
             <span className="badge-accent mb-4 inline-block">Our Services</span>
             <h1 className="heading-display mb-6">Full Property Cleanouts & Junk Removal</h1>
             <p className="text-body-lg">
-              Full cleanouts are a core part of our business. We work with homeowners, landlords, and apartment communities to clear entire properties and rental units, as well as handling individual junk removal requests across Oakland and Macomb County.
+              We specialize in full property cleanouts for homeowners, landlords, and apartment communities. We also handle single-item pickups, furniture and appliances, yard waste, and renovation debris across Oakland and Macomb County. No need to have an entire property to clear — smaller jobs are welcome.
             </p>
           </AnimatedSection>
         </div>
