@@ -194,9 +194,6 @@ const GetAQuote = () => {
                     Appliance Removal
                   </option>
                   <option value="Yard Waste">Yard Waste</option>
-                  <option value="Construction Debris">
-                    Construction Debris
-                  </option>
                   <option value="Other">Other</option>
                 </select>
               </div>
