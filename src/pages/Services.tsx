@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Home, Sofa, Refrigerator, Hammer, Trees, Trash2, Building2 } from "lucide-react";
+import { Home, Sofa, Refrigerator, Trees, Trash2, Building2 } from "lucide-react";
 import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
 import servicesImage from "@/assets/junk-removal-services.jpeg";
@@ -31,11 +31,6 @@ const offerings = [
     description: "Old appliances like washers, dryers, refrigerators, stoves, and similar large items can be loaded up and removed as part of a single pickup or larger cleanout.",
   },
   {
-    icon: Hammer,
-    title: "Construction and Renovation Debris",
-    description: "We can handle smaller loads of debris such as wood, drywall, trim, flooring, cabinets, and leftover material from home improvement work.",
-  },
-  {
     icon: Trees,
     title: "Yard Waste and Outdoor Junk",
     description: "Branches, bagged yard waste, outdoor clutter, broken equipment, and old backyard junk can all be cleared out to free up your space. Hot tub removal is also available, subject to access and job assessment.",
@@ -60,7 +55,7 @@ const Services = () => {
             <span className="badge-accent mb-4 inline-block">Our Services</span>
             <h1 className="heading-display mb-6">Full Property Cleanouts & Junk Removal</h1>
             <p className="text-body-lg">
-              We specialize in full property cleanouts for homeowners, landlords, and apartment communities. We also handle single-item pickups, furniture and appliances, yard waste, and renovation debris across Oakland and Macomb County. No need to have an entire property to clear — smaller jobs are welcome.
+              We specialize in full property cleanouts for homeowners, landlords, and apartment communities. We also handle single-item pickups, furniture and appliances, and yard waste across Oakland and Macomb County. No need to have an entire property to clear — smaller jobs are welcome.
             </p>
           </AnimatedSection>
         </div>
