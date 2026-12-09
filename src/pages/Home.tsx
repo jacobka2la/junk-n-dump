@@ -33,7 +33,7 @@ const Home = () => {
           <motion.div initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}>
             <span className="badge-accent mb-6 inline-block">Locally Owned • Insured • Free Estimates</span>
             <h1 className="font-heading max-w-5xl mx-auto mb-6 text-4xl md:text-5xl lg:text-[3.5rem] font-bold leading-none tracking-tight text-foreground">
-              Full Property Cleanouts & Junk Removal
+              Full Property Cleanouts & Junk Removal in Metro Detroit
             </h1>
             <p className="text-body-lg max-w-3xl mx-auto mb-10">
               From entire houses and apartments to packed basements and garages, Junk N Dump LLC handles complete property cleanouts across Oakland and Macomb County. Our insured crew takes care of the heavy lifting, hauling, and disposal. We also provide convenient furniture and appliance removal, yard waste hauling, and everyday junk pickups.
@@ -104,7 +104,7 @@ const Home = () => {
 
           <AnimatedSection delay={0.15}>
             <p className="text-body mb-6">
-              We serve Oakland and Macomb County with fast, reliable junk removal. From pickup to proper disposal, we take care of the entire process so you can enjoy a clean, stress-free space.
+              Based in West Bloomfield, Michigan, we serve Oakland and Macomb counties with fast, reliable junk removal and full property cleanouts. From pickup to proper disposal, we take care of the entire process so you can enjoy a clean, stress-free space.
             </p>
           </AnimatedSection>
 
