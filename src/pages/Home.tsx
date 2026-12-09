@@ -1,3 +1,4 @@
+import { GuideLinks } from "./ServiceGuide";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { Truck, Clock3, MessageSquare, MapPinned, ShieldCheck, Recycle, House, Wrench } from "lucide-react";
@@ -30,7 +31,7 @@ const Home = () => {
           <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/65 to-background" />
         </div>
         <div className="relative section-container text-center py-28 md:py-40 lg:py-48">
-          <motion.div initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}>
+          <motion.div initial={false} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}>
             <span className="badge-accent mb-6 inline-block">Locally Owned • Insured • Free Estimates</span>
             <h1 className="font-heading max-w-5xl mx-auto mb-6 text-4xl md:text-5xl lg:text-[3.5rem] font-bold leading-none tracking-tight text-foreground">
               Full Property Cleanouts & Junk Removal in Metro Detroit
@@ -49,7 +50,7 @@ const Home = () => {
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
               {credibilityItems.map((item, index) => (
-                <motion.div key={item.title} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.8 + index * 0.1 }} className="flex flex-col items-center text-center">
+                <motion.div key={item.title} initial={false} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.8 + index * 0.1 }} className="flex flex-col items-center text-center">
                   <div className="w-10 h-10 mb-3 rounded-full bg-primary-light/50 flex items-center justify-center">
                     <item.icon className="w-5 h-5 text-primary" />
                   </div>
@@ -155,6 +156,7 @@ const Home = () => {
           </AnimatedSection>
         </div>
       </section>
+    <GuideLinks />
     </PageLayout>
   );
 };
