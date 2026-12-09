@@ -8,7 +8,7 @@ const Footer = () => {
           <div>
             <h3 className="text-xl font-bold font-body text-primary-foreground mb-4 uppercase tracking-[0.15em]">Junk N Dump</h3>
             <p className="text-sm opacity-60 leading-relaxed max-w-xs mx-auto md:mx-0">
-              Local, student-owned junk removal serving Oakland County and Macomb County with same-day availability, free estimates, and straightforward hauling.
+              Locally owned and insured, specializing in full property cleanouts, apartment cleanouts, and junk removal across Oakland and Macomb County. Free estimates and same-day service when available.
             </p>
           </div>
 
