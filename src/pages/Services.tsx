@@ -1,3 +1,4 @@
+import { GuideLinks } from "./ServiceGuide";
 import { Link } from "react-router-dom";
 import { Home, Sofa, Refrigerator, Trees, Trash2, Building2 } from "lucide-react";
 import PageLayout from "@/components/PageLayout";
@@ -92,6 +93,7 @@ const Services = () => {
           </AnimatedSection>
         </div>
       </section>
+    <GuideLinks />
     </PageLayout>
   );
 };
