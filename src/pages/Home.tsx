@@ -75,7 +75,7 @@ const Home = () => {
               { title: "Basement & Garage Cleanouts", description: "Remove accumulated clutter and bulky items from packed storage spaces." },
               { title: "Property Management", description: "Single-unit and multi-unit cleanout requests for landlords and apartment communities." },
               { title: "Furniture & Appliance Removal", description: "Couches, mattresses, refrigerators, washers, dryers, and other bulky items." },
-              { title: "General Junk & Debris Removal", description: "Everyday clutter, yard waste, hot tubs, and smaller renovation debris loads." },
+              { title: "General Junk Removal", description: "Everyday clutter, yard waste, hot tubs, and other unwanted items." },
             ].map((item, index) => (
               <AnimatedSection key={item.title} delay={index * 0.08}>
                 <div className="card-elevated h-full">
