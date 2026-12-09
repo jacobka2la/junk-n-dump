@@ -33,14 +33,14 @@ const Home = () => {
           <motion.div initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}>
             <span className="badge-accent mb-6 inline-block">Locally Owned • Insured • Free Estimates</span>
             <h1 className="font-heading max-w-5xl mx-auto mb-6 text-4xl md:text-5xl lg:text-[3.5rem] font-bold leading-none tracking-tight text-foreground">
-              Full Property Cleanouts & Professional Junk Removal
+              Full Property Cleanouts & Junk Removal
             </h1>
             <p className="text-body-lg max-w-3xl mx-auto mb-10">
-              From entire houses and apartments to packed basements and garages, Junk N Dump LLC handles complete property cleanouts across Oakland and Macomb County. Our insured crew takes care of the heavy lifting, hauling, and disposal. Smaller junk removal jobs are welcome, too.
+              From entire houses and apartments to packed basements and garages, Junk N Dump LLC handles complete property cleanouts across Oakland and Macomb County. Our insured crew takes care of the heavy lifting, hauling, and disposal. We also provide convenient furniture and appliance removal, yard waste hauling, and everyday junk pickups.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
               <Link to="/services" className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-lg bg-primary text-primary-foreground hover:bg-primary-dark transition-colors duration-200 shadow-lg">
-                Explore Cleanout Services
+                Explore Our Services
               </Link>
               <Link to="/get-a-quote" className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-lg border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-colors duration-200">
                 Get a Free Quote
@@ -64,16 +64,18 @@ const Home = () => {
       <section className="section-padding bg-muted">
         <div className="section-container text-center">
           <AnimatedSection>
-            <span className="badge-accent mb-4 inline-block">Our Specialty</span>
-            <h2 className="heading-section mb-4">Complete Property Cleanouts</h2>
-            <p className="text-body-lg max-w-3xl mx-auto mb-10">One room or an entire property — we handle the removal from start to finish.</p>
+            <span className="badge-accent mb-4 inline-block">Our Services</span>
+            <h2 className="heading-section mb-4">From Full Cleanouts to Single-Item Pickups</h2>
+            <p className="text-body-lg max-w-3xl mx-auto mb-10">Whether you need an entire property emptied or just a few bulky items removed, we handle the heavy lifting.</p>
           </AnimatedSection>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               { title: "Full House Cleanouts", description: "Unwanted furniture, appliances, boxes, and household contents throughout the home." },
               { title: "Apartment Cleanouts", description: "Clear out rental units after move-outs and prepare them for the next occupant." },
               { title: "Basement & Garage Cleanouts", description: "Remove accumulated clutter and bulky items from packed storage spaces." },
               { title: "Property Management", description: "Single-unit and multi-unit cleanout requests for landlords and apartment communities." },
+              { title: "Furniture & Appliance Removal", description: "Couches, mattresses, refrigerators, washers, dryers, and other bulky items." },
+              { title: "General Junk & Debris Removal", description: "Everyday clutter, yard waste, hot tubs, and smaller renovation debris loads." },
             ].map((item, index) => (
               <AnimatedSection key={item.title} delay={index * 0.08}>
                 <div className="card-elevated h-full">
@@ -83,7 +85,7 @@ const Home = () => {
               </AnimatedSection>
             ))}
           </div>
-          <Link to="/get-a-quote" className="inline-flex mt-8 px-8 py-4 rounded-lg bg-primary text-primary-foreground font-semibold hover:bg-primary-dark">Get a Free Cleanout Estimate</Link>
+          <Link to="/get-a-quote" className="inline-flex mt-8 px-8 py-4 rounded-lg bg-primary text-primary-foreground font-semibold hover:bg-primary-dark">Get a Free Estimate</Link>
         </div>
       </section>
 
@@ -143,7 +145,7 @@ const Home = () => {
         </div>
         <div className="relative section-container text-center max-w-3xl">
           <AnimatedSection>
-            <h2 className="heading-section mb-6">Need an Entire Property Cleared Out?</h2>
+            <h2 className="heading-section mb-6">Need a Cleanout or Junk Pickup?</h2>
             <p className="text-body-lg mb-8">
               Send over a few details and we will get back to you with a free estimate. Same-day service is available when scheduling allows.
             </p>
