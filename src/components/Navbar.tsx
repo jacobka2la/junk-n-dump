@@ -1,4 +1,5 @@
 import { Link, useLocation } from "react-router-dom";
+import { Phone, Mail, ChevronDown } from "lucide-react";
 import placeholder from "@/assets/junkndumplogo.png";
 
 const navItems = [
@@ -8,6 +9,18 @@ const navItems = [
   { label: "Why Choose Us", path: "/why-choose-us" },
   { label: "Get a Quote", path: "/get-a-quote" },
 ];
+
+const ContactButton = () => (
+  <details className="relative shrink-0 group">
+    <summary className="list-none [&::-webkit-details-marker]:hidden cursor-pointer flex items-center gap-1 px-3 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-semibold whitespace-nowrap">
+      Contact <ChevronDown className="w-4 h-4" />
+    </summary>
+    <div className="absolute right-0 top-full mt-2 w-max max-w-[calc(100vw-2rem)] rounded-lg border border-border bg-card p-4 shadow-xl space-y-3">
+      <a href="tel:+12483879026" className="flex items-center gap-2 text-sm text-foreground hover:text-primary"><Phone className="w-4 h-4" /> (248) 387-9026</a>
+      <a href="mailto:junkndumpmi@gmail.com" className="flex items-center gap-2 text-sm text-foreground hover:text-primary"><Mail className="w-4 h-4" /> junkndumpmi@gmail.com</a>
+    </div>
+  </details>
+);
 
 const Navbar = () => {
   const location = useLocation();
@@ -43,10 +56,11 @@ const Navbar = () => {
             );
           })}
         </div>
+        <ContactButton />
       </div>
 
       <div className="md:hidden">
-        <div className="flex items-center justify-center h-16 px-4">
+        <div className="flex items-center justify-between gap-2 h-16 px-4">
           <Link to="/" className="flex items-center gap-3">
             <img
   src={placeholder}
@@ -58,6 +72,7 @@ const Navbar = () => {
               <span className="block text-[10px] text-muted-foreground uppercase tracking-[0.2em] mt-1">Junk Removal</span>
             </div>
           </Link>
+          <ContactButton />
         </div>
 
         <div className="overflow-x-auto border-t border-border scrollbar-hide">
